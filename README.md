@@ -2,6 +2,8 @@
 
 dcat扩展：tinymce富文本多图上传
 
+**运行环境：** PHP **^8.1（含 8.5）**，Laravel **^10–^13**。
+
 效果：
 
 ![Laravel](https://oss.tianwe.net/aoding9/0.png)
@@ -86,7 +88,7 @@ image_upload_url_editor：自定义上传接口，不填则使用Editor组件图
 - 1.0.1 （2023-6-30）
   - 配置项新增image_upload_url_editor，用于修改图片上传接口
 - 1.0.2（2025-10-22）
-  - 支持php8
+  - 支持 PHP 8.1–8.5
 - 1.0.3（2025-11-08）
   - 调整图片默认上传目录，若未配置image_editor，则与dcat默认的富文本图片上传目录一致，即'tinymce/images`，可通过imageDirectory改变。
   - 修复控制器中使用imageDirectory修改自定义目录不生效的bug
