@@ -6,13 +6,13 @@ dcat扩展：tinymce富文本多图上传
 
 效果：
 
-![Laravel](https://oss.tianwe.net/aoding9/0.png)
+![Laravel](docs/images/0.png)
 
-![Laravel](https://oss.tianwe.net/aoding9/1.png)
+![Laravel](docs/images/1.png)
 
-![Laravel](https://oss.tianwe.net/aoding9/2.png)
+![Laravel](docs/images/2.png)
 
-![Laravel](https://oss.tianwe.net/aoding9/3.png)
+![Laravel](docs/images/3.png)
 
 ## 安装
 
